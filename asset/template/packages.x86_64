@@ -369,6 +369,8 @@ system-config-printer
 
 # Fluxbox
 fluxbox
+feh
+gxmessage
 
 # Xfce
 abiword
